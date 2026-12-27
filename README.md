@@ -3,6 +3,8 @@
 把滑动开关做成九个会呼吸的小生态：一屏装下全部主题，每个都能左右拨动，
 总背景随开关状态在**黑夜**与**黄昏**之间渐变，雪花一直降落。
 
+**[⬇️ 下载 APK 直接安装](https://github.com/dogefree/nature-toggle/releases/latest)**（安卓 8.0+）
+
 ![雪地云雾开关](docs/snow-on.png)
 
 ## 玩法
