@@ -54,6 +54,14 @@ ffmpeg -i xmas.wav -c:a libvorbis -q:a 4 app/assets/xmas.ogg
 ffmpeg -i crickets.wav -c:a libvorbis -q:a 4 app/assets/crickets.ogg
 ```
 
+## 灵感来源与致谢
+
+本项目的灵感来自抖音作者 **@im_sorghum** 的苔藓水滴滑动开关作品：
+生图选方案、再用代码驱动 Blender 建模，并把「按压摊开、拖动滞后、
+松手回弹晃两下」写进动效描述。这个想法太酷了，我们照着学习复刻，
+并在此基础上扩展成九个主题、黑夜/黄昏总背景与双背景音。
+感谢原作者的创意；本项目与原作者无官方关联，如有冒犯请联系删除。
+
 ## 说明
 
 - 主题图片为 AI 生成后拆分加工（空轨道 + 透明旋钮），动效与代码为原创。
