@@ -1,0 +1,5 @@
+app/build/
+app/*.apk
+app/*.idsig
+app/debug.keystore
+*.wav
