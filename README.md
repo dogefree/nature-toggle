@@ -30,6 +30,7 @@ app/                  安卓原生应用（单 Activity，零第三方依赖）
   assets/             九个主题的轨道图、旋钮图与两段背景音
   build.sh            无 Gradle 手工打包脚本
 web/                  网页版雪地开关组件（HTML/CSS/JS，可直接嵌入页面）
+white-bg/             九个主题的暖白底单图，方便二次修改与复用
 gen-audio.js          背景音合成脚本（Node，生成 xmas/crickets 两段循环）
 docs/                 效果图
 ```
